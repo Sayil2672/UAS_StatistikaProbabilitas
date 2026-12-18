@@ -1,1 +1,1 @@
-UAS Komputasi Berbasis Jaringan 
+UAS
