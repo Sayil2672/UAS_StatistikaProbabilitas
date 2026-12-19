@@ -1,1 +1,1 @@
-UAS
+UAS Statistika & Probabilitas
